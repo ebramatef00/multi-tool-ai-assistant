@@ -14,17 +14,8 @@ This project shows how AI agents work by letting them pick the right tool for ea
 
 ## Setup
 
-1. Clone this repo and create a virtual environment:
-```bash
-python -m venv venv
-source venv/bin/activate  # Windows: venv\Scripts\activate
-```
-
-2. Install what you need:
-```bash
-pip install -r requirements.txt
-```
-
+1. Clone this repo and create a virtual environment
+2. Install requirements from requirements.txt
 3. Get a free API key from https://ai.google.dev and add it to a `.env` file:
 ```
 GOOGLE_API_KEY=your_key_here
@@ -45,28 +36,8 @@ Open the app and try asking:
 
 You can turn tools on/off in the sidebar and see how the agent thinks through problems.
 
-## Tech Stack
-
+## Tech tools
 - Python
 - LangChain for the agent logic
 - Google Gemini 2.5 Flash (free API)
 - Streamlit for the interface
-
-## Project Structure
-```
-multi-tool-assistant/
-├── app.py              # Web interface
-├── agent.py            # Agent setup
-├── tools/              # Individual tools
-│   ├── calculator.py
-│   ├── python_repl.py
-│   ├── time_tool.py
-│   └── joke_tool.py
-├── requirements.txt
-└── .env               # Your API key
-```
-
-## Notes
-
-This runs completely free using Gemini's API (1 million requests per day limit). No paid services needed.
-

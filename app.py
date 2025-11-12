@@ -56,20 +56,6 @@ st.markdown('<div class="sub-header">Powered by LangChain & Google Gemini</div>'
 
 # Sidebar
 with st.sidebar:
-    st.header("⚙️ Configuration")
-    
-    # API Key input (optional - can use .env)
-    api_key = st.text_input(
-        "Google API Key (optional)",
-        type="password",
-        value=os.getenv("GOOGLE_API_KEY", ""),
-        help="Enter your Google Gemini API key or set it in .env file"
-    )
-    
-    if api_key:
-        os.environ["GOOGLE_API_KEY"] = api_key
-    
-    st.divider()
     
     # Tool selection
     st.subheader("🛠️ Available Tools")
@@ -105,21 +91,7 @@ with st.sidebar:
     
     st.divider()
     
-    # Info section
-    st.subheader("ℹ️ About")
-    st.markdown("""
-    This AI assistant can:
-    - Solve math problems
-    - Execute Python code
-    - Tell you the time
-    - Share programming jokes
     
-    **Try asking:**
-    - "What's 234 * 567?"
-    - "Generate 5 random numbers and calculate their average"
-    - "What time is it?"
-    - "Tell me a joke!"
-    """)
 
 # Initialize or update agent
 if st.session_state.agent is None or st.session_state.get("last_tools") != enabled_tools:
